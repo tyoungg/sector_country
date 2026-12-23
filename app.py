@@ -16,7 +16,7 @@ def load_data():
         with open("data.json", "r") as f:
             return json.load(f)
     except FileNotFoundError:
-        st.error("Data file  not found. Please run  first.")
+        st.error("Data file `data.json` not found. Please run `fetch_data.py` first.")
         st.stop()
 
 data = load_data()
