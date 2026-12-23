@@ -14,11 +14,13 @@ An interactive, daily-updating dashboard built with **Streamlit**, **Plotly**, *
 - **🏭 Sector & Industry ETF Coverage**: Includes 11 core GICS sectors plus specialized thematic & industry ETFs:
   - Core Sectors: `XLK` (Tech), `XLV` (Health Care), `XLY` (Discretionary), `XLP` (Staples), `XLE` (Energy), `XLF` (Financials), `XLI` (Industrials), `XLU` (Utilities), `XLB` (Materials), `XLRE` (Real Estate), `XLC` (Communications)
   - Specialized Industries: `SOXX` (Semiconductors), `ITA` (US Aerospace & Defense), `XAR` (S&P Aerospace & Defense), `MADE` (Manufacturing & Industrials), `CARZ` (Global Auto)
-- **🎛️ Dynamic Controls**:
-  - **Year Slider**: Toggle through 30 years of calendar data (1996–2026).
-  - **Sorting Toggle**: Switch view between **Alphabetical (A–Z)** order and **Performance Rank (Best-to-Worst)**.
-- **📊 30-Year Summary Statistics**: Detailed tables calculating compound annual growth rates (CAGR), standard deviation (volatility), and historical best/worst years for every asset.
-- **⚡ Incremental Daily Updates**: Background **GitHub Actions** cron job updates only current-year YTD returns every night at midnight UTC, keeping existing historical records untouched and execution fast.
+- **🎛️ Dynamic Features & Tabs**:
+  - **📅 Annual Bar Chart & KPIs**: Interactive KPI cards showing Top Performer, Worst Performer, Average Return, and Market Spread alongside color-coded bar charts.
+  - **🔥 30-Year Heatmap Quilt**: Full 30-year performance matrix revealing decade-long market cycles and sector rotation.
+  - **📈 Head-to-Head Comparison & Growth**: Compare 2–6 custom ETFs head-to-head with interactive Growth of $10,000 line charts.
+  - **⚖️ Risk vs. Return Analysis**: Scatter plot comparing compound annual returns (CAGR) vs annualized volatility.
+  - **📥 Data Export**: Download filtered data tables directly to CSV.
+- **⚡ Incremental Daily Updates**: Background **GitHub Actions** cron job updates current-year YTD returns every night at midnight UTC.
 
 ---
 

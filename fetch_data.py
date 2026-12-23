@@ -25,22 +25,22 @@ COUNTRY_ETFS = {
 }
 
 INDUSTRY_ETFS = {
-    "XLK": "Technology Sector",
-    "XLV": "Health Care Sector",
-    "XLY": "Consumer Discretionary Sector",
-    "XLP": "Consumer Staples Sector",
-    "XLE": "Energy Sector",
-    "XLF": "Financials Sector",
-    "XLI": "Industrials Sector",
-    "XLU": "Utilities Sector",
-    "XLB": "Materials Sector",
-    "XLRE": "Real Estate Sector",
-    "XLC": "Communication Services",
-    "SOXX": "Semiconductors Industry",
-    "ITA": "US Aerospace & Defense Industry",
-    "XAR": "S&P Aerospace & Defense Industry",
-    "MADE": "Manufacturing & Industrials",
-    "CARZ": "Global Auto Industry",
+    "XLK": {"name": "Technology Sector", "category": "Core GICS Sector"},
+    "XLV": {"name": "Health Care Sector", "category": "Core GICS Sector"},
+    "XLY": {"name": "Consumer Discretionary Sector", "category": "Core GICS Sector"},
+    "XLP": {"name": "Consumer Staples Sector", "category": "Core GICS Sector"},
+    "XLE": {"name": "Energy Sector", "category": "Core GICS Sector"},
+    "XLF": {"name": "Financials Sector", "category": "Core GICS Sector"},
+    "XLI": {"name": "Industrials Sector", "category": "Core GICS Sector"},
+    "XLU": {"name": "Utilities Sector", "category": "Core GICS Sector"},
+    "XLB": {"name": "Materials Sector", "category": "Core GICS Sector"},
+    "XLRE": {"name": "Real Estate Sector", "category": "Core GICS Sector"},
+    "XLC": {"name": "Communication Services", "category": "Core GICS Sector"},
+    "SOXX": {"name": "Semiconductors Industry", "category": "Thematic & Industry"},
+    "ITA": {"name": "US Aerospace & Defense Industry", "category": "Thematic & Industry"},
+    "XAR": {"name": "S&P Aerospace & Defense Industry", "category": "Thematic & Industry"},
+    "MADE": {"name": "Manufacturing & Industrials", "category": "Thematic & Industry"},
+    "CARZ": {"name": "Global Auto Industry", "category": "Thematic & Industry"},
 }
 
 def fetch_historical_full(ticker_dict):
